@@ -50,7 +50,7 @@ BEST_REGION = min(CARBON, key=CARBON.get)
 # GEMINI CLIENT (using google-genai SDK)
 # ─────────────────────────────────────────────────────────────────────
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "REDACTED_GCP_API_KEY")
 gemini_model = None
 GEMINI_READY = bool(GEMINI_API_KEY)
 
